@@ -1,8 +1,8 @@
-ipublic class sample
+public class Sample
 {
-	public static void main (strings args[])
+	public Static void main (Strings args[])
 	{
-		system.out.print("rekha");
+		System.out.print("rekha");
 	}
 
 }
