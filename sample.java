@@ -1,6 +1,6 @@
 public class Sample
 {
-	public Static void main (Strings args[])
+	public static void main (Strings args[])
 	{
 		System.out.print("rekha");
 	}
